@@ -50,32 +50,8 @@ We aim to build a model to detect if a transaction is normal or fraudulent using
   - Random Forest is chosen as the final model due to its superior accuracy, recall, and precision.
   - This solution is highly applicable in real-world settings like fraud detection where minimizing both false positives and negatives is critical.
 
-# Links 
-- [Kaggle Notebook](https://www.kaggle.com/code/muhammadrubymuhammad/creditcardfrauddetection?scriptVersionId=199660855)
-- [LinkedIn Account](https://www.linkedin.com/in/muhammad-ruby-muhammad)
-- [Email](mohamedroby831@gmail.com)
-
-## how to run project >>
 
 
-1. Clone the repository:
-
-        git clone https://github.com/MuhammadRuby/Crdit_Card_Fraud_Detection.git 
-
-2. Install dependencies:
-
-        python -m venv venv
-        
-        source venv/bin/activate  # For Linux/macOS
-        
-        venv\Scripts\activate.bat  # For Windows
-        
-        pip install -r requirements.txt
-
-3. download data set from this Link [Kaggle Dataset Link](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
-4. edit path of data in code and run 
 
 
-## Author
-Muhammad Ruby
 
